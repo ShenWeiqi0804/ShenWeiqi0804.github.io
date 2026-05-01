@@ -1,0 +1,53 @@
+@keyframes selectionAnimation {
+    0% {width: 0%;}
+    100% {width: 100%;}
+}
+
+.selection {
+    width: 70px;
+    height: 25px;
+    display: inline-block;
+    text-align: center;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.AnimationSelection {
+    width: 0px;
+    height: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(21, 87, 211);
+}
+#selection1:hover #selection1Animation, #selection2:hover #selection2Animation {
+    animation-duration: 400ms;
+    animation-name: selectionAnimation;
+    animation-delay: 0s;
+    animation-timing-function: ease-out;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-play-state: running;
+    animation-fill-mode: forwards;
+}
+
+#main {
+    min-width: 100%;
+}
+.ActivatedSelection>.AnimationSelection {
+    animation: none !important;
+    width: 100% !important;
+}
+
+#step1, #step2 {
+    margin-top: 12px;
+    outline: double 1px rgb(21, 87, 211);
+    min-width: 100%;
+}
+#step2 {
+    display: none;
+}
+
+#RSAPub {
+    width: 50%;
+    height: auto;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link type="text/css" rel="stylesheet" href="style.css" />
+    <script src="crypto.js"></script>
+    <script src="logic.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;">没错这只是个测试兄弟</h1>
+    <div id="main">
+        <pre style="font-family: Arial, Helvetica, sans-serif;text-align: center;">🎵Dormi cara columbula
+O columbula mea
+Splendeat fenestra, adsint somnia flora
+O cara filia lunae
+Neve plumam pulvis foedet tuam
+Nec iam complexum alma
+Capias bona somnias a luna
+        </pre>
+        <div id="selection">
+            <div id="selection1" class="ActivatedSelection selection" onclick="activateSelection(1);">
+                <div>交换密钥</div>
+                <div id="selection1Animation" class="AnimationSelection"></div>
+            </div>
+            <div id="selection2" class="DisactivatedSelection selection" onclick="activateSelection(2);">
+                <div>通信</div>
+                <div id="selection2Animation" class="AnimationSelection"></div>
+            </div>
+        </div>
+
+        <div id="step1">
+            <button onclick="generatePubRSA();" style="display: block;" id="generatePubRSA">生成RSA公钥</button>
+            <span id="label">请输入得到的RSA公钥：</span><textarea id="RSAPub"></textarea>
+            <button onclick="GenerateAES();" style="display: block" id="importRSA">导入RSA公钥</button>
+        </div>
+        <div id="step2">
+            <div>
+                <span>原文：</span><textarea id="originArea" style="min-width: 50%;"></textarea>
+            </div>
+            <div>
+                <span>密文：</span><textarea id="encryptedArea" style="min-width: 50%;"></textarea>
+            </div>
+            <button onclick="encrypt();">加密</button>
+            <button onclick="decrypt();">解密</button>
+        </div>
+    </div>
+</body>
+</html>
+
+<script>if (!checkAvailability()) { alert("不支持...果咩呐");};</script>
